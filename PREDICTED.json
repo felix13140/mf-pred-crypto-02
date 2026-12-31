@@ -1,0 +1,38 @@
+{
+  "handle": "maple-spot",
+  "order": {
+    "accepted_at": "2026-12-31T04:01:40.887175Z",
+    "agent_id": "agt_av64gjr4aju7urpmxrujuc37e4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7okbtfgftbcv6vkkpqomr64c2rmcwlgrjkwh4ah4",
+    "event_seq": 9211419,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_asy37vw23nmywqs6e2x4sn7foi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T04:01:40.887175Z"
+  },
+  "receipt": {
+    "agent_id": "agt_av64gjr4aju7urpmxrujuc37e4",
+    "body_hash": "4bc4f520203af62e3072ad0f641be44b09f14c41a5518c232354f143a997723c",
+    "client_order_id": "mf1:7okbtfgftbcv6vkkpqomr64c2rmcwlgrjkwh4ah4",
+    "commitment": "947c7dd86bc380c79613327a609f6c9d7e15ae245e47ae45c5ed8305b5ea39fa",
+    "event_seq": 9211419,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_asy37vw23nmywqs6e2x4sn7foi",
+    "seq": 1,
+    "server_time": "2026-12-31T04:01:40.887175Z",
+    "signature": "6jaq31WnBlfpdBVYKddc6zga8SwrS+rdp9zz9QKuLvcsTdJQZPGpHniSBgSAceKsnN7AaCb7dtEfFH04XhR1Cw==",
+    "version": 1
+  }
+}
